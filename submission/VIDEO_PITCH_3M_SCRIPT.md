@@ -26,7 +26,7 @@
   GitHub: https://github.com/XYZyrAI/veilpay-bnb
   Live Demo: https://veilpay-bnb-xi.vercel.app
   BSC Testnet VeilPayVault: 0x2511Bc07c7A6BC582E0afDd54029BCa8e945007C
-  X Post: [X_POST_URL]
+  X Post: https://x.com/XYZyrA0/status/2134301126845689885
 
   Chapters:
   0:00 The Double Privacy Leak

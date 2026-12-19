@@ -14,7 +14,7 @@ Confidential batch payroll, branchless encrypted treasury budget caps, vendor mi
 
 **HackQuest BNB Privacy Hackathon** · Primary Track: **Zama — Confidential Onchain Finance (`10,000 cUSDT`)** · Network Privacy Layer: **Nym Mixnet**
 
-[Live Web Demo](https://veilpay-bnb-xi.vercel.app) · [3-Min Video Pitch `[TO BE FILLED AFTER UPLOAD]`] · [X Intro Post `[TO BE FILLED AFTER POST]`]
+[Live Web Demo](https://veilpay-bnb-xi.vercel.app) · [3-Min Video Pitch `[TO BE FILLED AFTER UPLOAD]`] · [X Intro Post](https://x.com/XYZyrA0/status/2134301126845689885)
 
 </div>
 

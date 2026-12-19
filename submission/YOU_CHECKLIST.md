@@ -53,9 +53,8 @@ Everything requiring human logins, wallets, faucet clicks, external publishing, 
 - [ ] **12. Upload rendered `2:53` pitch video to YouTube `@XYZyrAI` (`~3 min`, `$0`)** — *MP4, SRT & Thumbnail rendered `2026-12-19`!*
   - Files in `submission/renders/` (gitignored): `VeilPay_Pitch_3m.mp4` (`173.1s`, `5.83 MB`, `1280×720`, Emma TTS + `xyzyrai-watermark.png`), `VeilPay_Pitch_3m.srt`, `VeilPay_Thumbnail.png`.
   - Upload to **YouTube `@XYZyrAI`** (`https://studio.youtube.com`, Visibility: **Public** or **Unlisted** — prefer Public for judges!). Copy `youtu.be/...` link.
-- [ ] **13. Post flagship tweet (and optional thread) from `@XYZyrA0` (`~5 min`, `$0`)**
-  - Follow `submission/X_INTRO_POST.md` on **`https://x.com/XYZyrA0`** (verify `@` mentions autocomplete!).
-  - Copy the exact tweet URL (`https://x.com/XYZyrA0/status/...`).
+- [x] **13. Post flagship tweet (and optional thread) from `@XYZyrA0`** — **DONE `2026-12-19`**
+  - Live URL: [`https://x.com/XYZyrA0/status/2134301126845689885`](https://x.com/XYZyrA0/status/2134301126845689885)
 
 ---
 

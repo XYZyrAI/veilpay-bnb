@@ -71,7 +71,7 @@ export const BSCSCAN_BASE_URL = 'https://testnet.bscscan.com';
 
 export const PUBLIC_LINKS = {
   github: import.meta.env.VITE_GITHUB_URL?.trim() || 'https://github.com/XYZyrAI/veilpay-bnb',
-  xPost: import.meta.env.VITE_X_POST_URL?.trim() || 'https://x.com/XYZyrA0',
+  xPost: import.meta.env.VITE_X_POST_URL?.trim() || 'https://x.com/XYZyrA0/status/2134301126845689885',
   faucetBnb: 'https://www.bnbchain.org/en/testnet-faucet',
   zamaDocs: 'https://docs.zama.org/protocol',
   nymDocs: 'https://nym.com/docs/developers/mix-fetch',
