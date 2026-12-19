@@ -57,9 +57,9 @@ interface TreasuryTabProps {
 }
 
 const DEFAULT_ROWS: PayrollDraftRow[] = [
-  { id: 'r1', recipient: '0x111111111111111111111111111111111111dEaD', amount: '4500', memoTag: 'Core Protocol Eng — Dec' },
-  { id: 'r2', recipient: '0x222222222222222222222222222222222222bEEF', amount: '3200', memoTag: 'Security Audit Retainer' },
-  { id: 'r3', recipient: '0x333333333333333333333333333333333333cAFE', amount: '4000', memoTag: 'Bonus (tests branchless cap)' },
+  { id: 'r1', recipient: '0x111111111111111111111111111111111111dead', amount: '4500', memoTag: 'Core Protocol Eng — Dec' },
+  { id: 'r2', recipient: '0x222222222222222222222222222222222222beef', amount: '3200', memoTag: 'Security Audit Retainer' },
+  { id: 'r3', recipient: '0x333333333333333333333333333333333333cafe', amount: '4000', memoTag: 'Bonus (tests branchless cap)' },
 ];
 
 export function TreasuryTab({

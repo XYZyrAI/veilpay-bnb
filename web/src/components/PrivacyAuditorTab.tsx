@@ -314,10 +314,10 @@ export function PrivacyAuditorTab({
                 <th className="pb-3 pr-3">Data / Metadata Field</th>
                 <th className="pb-3 pr-3">On-Chain / Wire Layer</th>
                 <th className="pb-3 pr-3">Public Observer</th>
-                <th className="pb-3 text-center">Owner</th>
-                <th className="pb-3 text-center">Recipient</th>
-                <th className="pb-3 text-center">Auditor</th>
-                <th className="pb-3 text-center">Verifier*</th>
+                <th className="pb-3 px-3 text-center whitespace-nowrap">Owner</th>
+                <th className="pb-3 px-3 text-center whitespace-nowrap">Recipient</th>
+                <th className="pb-3 px-3 text-center whitespace-nowrap">Auditor</th>
+                <th className="pb-3 px-3 text-center whitespace-nowrap">Verifier*</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[#1E293B]/60">
