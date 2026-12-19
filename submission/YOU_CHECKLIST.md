@@ -38,27 +38,11 @@ Everything requiring human logins, wallets, faucet clicks, external publishing, 
 
 ## Phase 2 — Privacy Audit, GitHub Push & Vercel Deploy (~15 min, `$0`)
 
-- [ ] **8. Confirm privacy audit passes BEFORE pushing**
-  - Walk through `submission/SECURITY_PRIVACY_AUDIT.md` — confirm zero `.env` files, zero private keys, zero WhatsApp/phone numbers, zero personal home IPs in `web/public/routing-report.json`.
-- [ ] **9. Create public GitHub repo under `XYZyrAI` & push (`~5 min`, `$0`)**
-  ```powershell
-  cd c:\Users\PC\.gemini\antigravity\scratch\BuildingCryptoBounties\work\hackquest-bnb-privacy
-  git init
-  git add .
-  git status   # double-check NO .env, NO broadcast/, NO private files staged!
-  git commit -m "feat: VeilPay confidential payroll & escrow (Zama FHE + Nym Mixnet)"
-  gh repo create XYZyrAI/veilpay-bnb --public --source=. --remote=origin --push
-  ```
-- [ ] **10. Deploy `web\` to Vercel (`~5 min`, `$0`)**
-  - Either run `cd web; npx.cmd vercel --prod` or connect `XYZyrAI/veilpay-bnb` on `https://vercel.com` with:
-    - Root Directory: `web`
-    - Framework Preset: `Vite`
-    - Env Vars:
-      - `VITE_VEILPAY_VAULT_ADDRESS = 0x<DEPLOYED_VAULT_ADDRESS>`
-      - `VITE_X_POST_URL = https://x.com/XYZyrA0/status/...` *(optional — can update after posting)*
-      - `VITE_GITHUB_URL = https://github.com/XYZyrAI/veilpay-bnb` *(optional)*
-  - `vercel.json` already sets SPA rewrites + `COOP`/`COEP`/`no-referrer` headers, and the lazy Nym chunk (`18.45 MB`) fits easily under Vercel's 100 MB limit. `web/public/routing-report.json` is already live-verified (`4/4` Nym flows, redacted clearnet IP).
-  - Open the live HTTPS URL in an incognito tab and confirm BSC Testnet telemetry + Nym Routing Report tab render cleanly.
+- [x] **8. Confirm privacy audit passes BEFORE pushing** — **DONE `2026-12-19`** (`0` hits across 51 staged files, including exact deployer PK check).
+- [x] **9. Create public GitHub repo under `XYZyrAI` & push** — **DONE `2026-12-19`**
+  - Live public repo: [`https://github.com/XYZyrAI/veilpay-bnb`](https://github.com/XYZyrAI/veilpay-bnb) (latest commit `3441c11`).
+- [x] **10. Deploy `web\` to Vercel** — **DONE `2026-12-19`**
+  - Live production URL: [`https://veilpay-bnb-xi.vercel.app`](https://veilpay-bnb-xi.vercel.app) (verified public HTTP 200, all 4 tabs loaded cleanly, live BSC Testnet telemetry + `VeilPayVault 0x2511…007C`).
 
 ---
 
@@ -66,8 +50,8 @@ Everything requiring human logins, wallets, faucet clicks, external publishing, 
 
 - [ ] **11. Perform 1 real end-to-end demo run on BSC Testnet (`~10 min`, `$0`)**
   - Connect wallet to BSC Testnet (`97`) -> approve/fund treasury (or wrap `USDCMock -> cUSDCMock`) -> execute a sample batch payroll (including 1 over-cap item) -> capture clean screenshots + BscScan tx links.
-- [ ] **12. Record / approve 3:00 pitch video & upload to YouTube `@XYZyrAI` (`~20 min`, `$0`)**
-  - Follow `submission/VIDEO_PITCH_3M_SCRIPT.md` (`1280×720`, Emma TTS, `.srt` captions, `xyzyrai-watermark.png`, **≤ 3:00 exact**!).
+- [ ] **12. Upload rendered `2:53` pitch video to YouTube `@XYZyrAI` (`~3 min`, `$0`)** — *MP4, SRT & Thumbnail rendered `2026-12-19`!*
+  - Files in `submission/renders/` (gitignored): `VeilPay_Pitch_3m.mp4` (`173.1s`, `5.83 MB`, `1280×720`, Emma TTS + `xyzyrai-watermark.png`), `VeilPay_Pitch_3m.srt`, `VeilPay_Thumbnail.png`.
   - Upload to **YouTube `@XYZyrAI`** (`https://studio.youtube.com`, Visibility: **Public** or **Unlisted** — prefer Public for judges!). Copy `youtu.be/...` link.
 - [ ] **13. Post flagship tweet (and optional thread) from `@XYZyrA0` (`~5 min`, `$0`)**
   - Follow `submission/X_INTRO_POST.md` on **`https://x.com/XYZyrA0`** (verify `@` mentions autocomplete!).
