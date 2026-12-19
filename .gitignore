@@ -1,0 +1,67 @@
+# Environment variables & secrets (NEVER commit!)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*mnemonic*
+*seed*
+secrets/
+
+# Foundry / Solidity build artifacts
+contracts/broadcast/
+contracts/cache/
+contracts/out/
+contracts/dependencies/
+broadcast/
+cache/
+out/
+
+# Node.js / Vite / TypeScript
+node_modules/
+web/node_modules/
+web/dist/
+web/dist-ssr/
+web/.vite/
+web/.vercel/
+.vercel/
+*.tsbuildinfo
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tmp
+*.bak
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local research dumps (large raw captures & one-off scraper scripts)
+research/*.html
+research/*.htm
+research/*.raw.json
+research/*.txt
+research/*.mjs
+research/hackquest_parsed.json
+research/docs.*
+research/nym.*
+research/raw.*
+
+# Video / media render scratch files (keep final script & thumbnails intentional)
+submission/renders/
+submission/tmp/
+*.mp4
+*.wav
+*.mp3
+*.srt

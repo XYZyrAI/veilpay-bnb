@@ -1,0 +1,120 @@
+{
+  "generatedAt": "2026-12-19T12:38:35.165Z",
+  "environment": "Windows local test runner (win32/x64) · tunnel setup 13981ms",
+  "nodeVersion": "v26.15.0",
+  "mixFetchPackage": "@nymproject/mix-fetch@3.1.2",
+  "privacyNote": "Clearnet source IP is intentionally redacted in memory after comparison. Only the boolean ipChanged result and public Nym exit IPR IP are recorded.",
+  "summary": {
+    "totalFlows": 4,
+    "clearnetOk": 4,
+    "nymOk": 4,
+    "ipChangedVerified": true,
+    "failClosedPassed": true,
+    "overallStatus": "VERIFIED_LIVE"
+  },
+  "bypassGuard": {
+    "testName": "Disconnected Mixnet Tunnel — Fail-Closed Assertion",
+    "failClosed": true,
+    "clearnetFallbackOccurred": false,
+    "observedBehavior": "PASSED: mixFetch threw \"tunnel error: tunnel not ready: Shutdown\" with zero calls to globalThis.fetch."
+  },
+  "flows": [
+    {
+      "id": "ip-echo",
+      "label": "IP Echo Check",
+      "target": "https://api.ipify.org?format=json",
+      "clearnet": {
+        "ok": true,
+        "latencyMs": 959,
+        "summary": "HTTP 200 · x.x.x.x (IPv4 ISP redacted)",
+        "redactedIp": "x.x.x.x (IPv4 ISP redacted)"
+      },
+      "nym": {
+        "ok": true,
+        "latencyMs": 7254,
+        "summary": "HTTP 200 · exit 194.29.186.186",
+        "exitIp": "194.29.186.186"
+      },
+      "overheadMs": 6295,
+      "overheadRatio": 7.56,
+      "ipChanged": true
+    },
+    {
+      "id": "bsc-block",
+      "label": "BSC Testnet eth_blockNumber",
+      "target": "https://bsc-testnet-rpc.publicnode.com",
+      "clearnet": {
+        "ok": true,
+        "latencyMs": 1001,
+        "summary": "HTTP 200 · block #149,386,481"
+      },
+      "nym": {
+        "ok": true,
+        "latencyMs": 15426,
+        "summary": "HTTP 200 · block #149,386,567"
+      },
+      "overheadMs": 14425,
+      "overheadRatio": 15.41
+    },
+    {
+      "id": "cusdc-symbol",
+      "label": "cUSDCMock.symbol() eth_call",
+      "target": "https://bsc-testnet-rpc.publicnode.com -> 0xbD875FBC6048461f703691793049Da082CeF9e78",
+      "clearnet": {
+        "ok": true,
+        "latencyMs": 314,
+        "summary": "HTTP 200 · symbol() = \"cUSDCMock\""
+      },
+      "nym": {
+        "ok": true,
+        "latencyMs": 965,
+        "summary": "HTTP 200 · symbol() = \"cUSDCMock\""
+      },
+      "overheadMs": 651,
+      "overheadRatio": 3.07
+    },
+    {
+      "id": "zama-relayer",
+      "label": "Zama Relayer Origin",
+      "target": "https://relayer.testnet.zama.org",
+      "clearnet": {
+        "ok": true,
+        "latencyMs": 1530,
+        "summary": "HTTP 404 (origin reachable)"
+      },
+      "nym": {
+        "ok": true,
+        "latencyMs": 7330,
+        "summary": "HTTP 404 (origin reachable via IPR)"
+      },
+      "overheadMs": 5800,
+      "overheadRatio": 4.79
+    }
+  ],
+  "exceptions": [
+    {
+      "endpoint": "Browser Wallet Provider (MetaMask / Rabby / OKX)",
+      "transport": "Wallet Provider",
+      "reason": "Signed transactions (`eth_sendRawTransaction`) and wallet EIP-712 signatures are broadcast by the user wallet extension using the wallet configured RPC.",
+      "mitigation": "Users can point their wallet custom BSC Testnet RPC to a self-hosted Nym-tunneled proxy or VPN; VeilPay itself never broadcasts raw signed txs over clearnet."
+    },
+    {
+      "endpoint": "Static Web App Assets & Hosting (Vercel / Fonts CDN)",
+      "transport": "Clearnet",
+      "reason": "Initial HTML/JS/CSS/WASM bundle delivery happens before @nymproject/mix-fetch initializes its Web Worker tunnel in the browser. Google Fonts stylesheet is fetched by CSS if reachable.",
+      "mitigation": "Self-hostable static build (`vite build`); zero analytics, zero third-party trackers, `Referrer-Policy: no-referrer`. System fonts degrade cleanly if CDN is blocked."
+    },
+    {
+      "endpoint": "Nym Entry Gateway WebSocket (wss://<entry-gateway>)",
+      "transport": "Clearnet",
+      "reason": "By design, the client connects directly to the 1st hop (entry gateway) of the 3-hop Sphinx mixnet. The entry gateway sees connection timing/IP, NEVER the destination URL or RPC payload.",
+      "mitigation": "Encrypted end-to-end inside Sphinx packets + rustls TLS to the destination IPR exit."
+    },
+    {
+      "endpoint": "Zama Key Verification Chain Preset (Sepolia 11155111)",
+      "transport": "Clearnet",
+      "reason": "Inside `@zama-fhe/sdk` bscTestnet preset, cross-chain KMS key verification references Sepolia RPC `ethereum-sepolia-rpc.publicnode.com` when verifying fresh gateway keys.",
+      "mitigation": "Route custom fetch/relayer calls through mixFetch when Strict Nym mode is enabled; cache verified keys locally."
+    }
+  ]
+}

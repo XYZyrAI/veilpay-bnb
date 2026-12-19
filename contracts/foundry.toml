@@ -1,0 +1,22 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["dependencies"]
+solc_version = "0.8.27"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 800
+via_ir = false
+fs_permissions = [{ access = "read-write", path = "./" }]
+
+[dependencies]
+forge-std = "1.11.0"
+"@encrypted-types" = "0.0.4"
+"@fhevm-solidity" = "0.14.9"
+"@fhevm-forge" = "0.14.1"
+
+[rpc_endpoints]
+bsc_testnet = "https://bsc-testnet-rpc.publicnode.com"
+
+[etherscan]
+bsc_testnet = { key = "${BSCSCAN_API_KEY}", chain = 97 }
