@@ -8,9 +8,7 @@ Everything requiring human logins, wallets, faucet clicks, external publishing, 
 
 ## Phase 0 — Accounts & Testnet Prep (~15 min, `$0`)
 
-- [ ] **1. Log in / register on HackQuest (`~3 min`, `$0`)**
-  - URL: `https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon`
-  - Register with your **`XYZyrAI`** builder email/wallet (isolate from personal accounts!).
+- [x] **1. Log in / register on HackQuest** — **DONE `2026-12-19`** (`ZyraTheGreat`, registered for BNB Privacy Hackathon).
 - [ ] **2. *(High-leverage)* RSVP to Zama Developer Office Hours (`~1 min`, `$0`)**
   - When: **Tuesday, Dec 22, 2026 at 10:00 UTC (17:00 ICT)**
   - URL: `https://luma.com/zama-bnb-workshop` (backup help: `developer@zama.org`)
@@ -59,9 +57,8 @@ Everything requiring human logins, wallets, faucet clicks, external publishing, 
 
 ## Phase 4 — Final HackQuest Submission & Post-Win KYC (~5 min)
 
-- [ ] **14. Submit on HackQuest before `2027-01-15T23:59:00Z`**
-  - URL: `https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon`
-  - Paste all 4 verified public URLs + select Custom Track: **`Zama`** from `submission/HACKQUEST_SUBMISSION_FIELDS.md`.
-  - Verify submission confirmation screenshot & check all links open publicly in incognito!
+- [x] **14. Submit on HackQuest before `2027-01-15T23:59:00Z`** — **DONE `2026-12-19`** (`Successfully Submit Project` · Track: **`Zama — Confidential Onchain Finance`**)
+  - Public Project URL: [`https://www.hackquest.io/projects/VeilPay-hVn8HD`](https://www.hackquest.io/projects/VeilPay-hVn8HD)
+  - All 4 mandatory URLs submitted & verified (GitHub, Vercel, X `@XYZyrA0`, YouTube `@XYZyrAI`).
 - [ ] **15. Post-judging (`2027-01-22`+) — KYC on payout if selected**
   - Monitor HackQuest notifications / `XYZyrAI` email. Complete standard sponsor KYC only if awarded a `cUSDT` prize.
