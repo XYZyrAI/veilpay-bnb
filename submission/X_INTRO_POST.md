@@ -50,7 +50,7 @@ VeilPay closes both.
 3/ Network — @nymproject mix-fetch (3-hop Sphinx, E2E TLS) + strict fail-closed guard & clearnet exception register.
 
 Code: https://github.com/XYZyrAI/veilpay-bnb
-Pitch: [VIDEO_URL]
+Pitch: https://youtu.be/yfZOXZ-9ahM
 Vault: 0x2511Bc07c7A6BC582E0afDd54029BCa8e945007C
 
 Built for HackQuest BNB Privacy · @XYZyrA0

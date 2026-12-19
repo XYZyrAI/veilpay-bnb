@@ -50,9 +50,8 @@ Everything requiring human logins, wallets, faucet clicks, external publishing, 
 
 - [ ] **11. Perform 1 real end-to-end demo run on BSC Testnet (`~10 min`, `$0`)**
   - Connect wallet to BSC Testnet (`97`) -> approve/fund treasury (or wrap `USDCMock -> cUSDCMock`) -> execute a sample batch payroll (including 1 over-cap item) -> capture clean screenshots + BscScan tx links.
-- [ ] **12. Upload rendered `2:53` pitch video to YouTube `@XYZyrAI` (`~3 min`, `$0`)** — *MP4, SRT & Thumbnail rendered `2026-12-19`!*
-  - Files in `submission/renders/` (gitignored): `VeilPay_Pitch_3m.mp4` (`173.1s`, `5.83 MB`, `1280×720`, Emma TTS + `xyzyrai-watermark.png`), `VeilPay_Pitch_3m.srt`, `VeilPay_Thumbnail.png`.
-  - Upload to **YouTube `@XYZyrAI`** (`https://studio.youtube.com`, Visibility: **Public** or **Unlisted** — prefer Public for judges!). Copy `youtu.be/...` link.
+- [x] **12. Upload rendered `2:53` pitch video to YouTube `@XYZyrAI`** — **DONE `2026-12-19`**
+  - Live URL: [`https://youtu.be/yfZOXZ-9ahM`](https://youtu.be/yfZOXZ-9ahM) (`173.1s`, `5.83 MB`, `1280×720`, Emma TTS + `.srt` + custom thumbnail + `xyzyrai-watermark.png`).
 - [x] **13. Post flagship tweet (and optional thread) from `@XYZyrA0`** — **DONE `2026-12-19`**
   - Live URL: [`https://x.com/XYZyrA0/status/2134301126845689885`](https://x.com/XYZyrA0/status/2134301126845689885)
 

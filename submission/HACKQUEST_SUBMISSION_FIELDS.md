@@ -16,7 +16,7 @@
 | 1 | `Codebase URL` | **Mandatory** | 300 chars | `https://github.com/XYZyrAI/veilpay-bnb` |
 | 2 | `App website URL` | **Mandatory** | 300 chars | `https://veilpay-bnb-xi.vercel.app` |
 | 3 | `URL of your X post introducing the product` | **Mandatory** | 300 chars | `https://x.com/XYZyrA0/status/2134301126845689885` |
-| 4 | `Video pitch URL` | **Mandatory** | 300 chars | `[TO BE FILLED — e.g. https://youtu.be/... (exact ≤ 3:00 runtime!)]` |
+| 4 | `Video pitch URL` | **Mandatory** | 300 chars | `https://youtu.be/yfZOXZ-9ahM` |
 | 5 | `Custom Track` | Optional in schema (`selectionMode: "single"`) | Single select | **`Zama`** — Confidential Onchain Finance (`10,000 cUSDT`, 5 winners) |
 
 ---
